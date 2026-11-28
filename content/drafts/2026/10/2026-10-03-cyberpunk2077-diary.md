@@ -384,3 +384,19 @@ Played more in the evening. Still impressed. Still enjoying. I might not play mo
 #### Thursday, November 26, 2026, 7:06 PM CST
 
 Played some more. Leveled up D5 Cooperhead to Tier 5++ state. Going to stop now and do things for Thanksgiving like fixing dinner. 
+
+#### Saturday, November 28, 2026, 11:55 AM CST
+
+Time to get back into Dogtown. 
+
+I spent yesterday playing some Borderlands 3. I also wrote a blog post on Operation Backlog 2027. I am going to focus on writing game diaries. Off we go. 
+
+`Saturday, November 28, 2026, 1:32 PM CST`
+
+Taking a break to edit videos. 
+
+`Saturday, November 28, 2026, 2:14 PM CST`
+
+Done with video editing. Going to clean up the saves because there are too many of them, and then play for a bit, and then make lunch. 
+
+I am also going to stream for my friend. Just updated OBS. 
