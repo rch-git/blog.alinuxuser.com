@@ -15,7 +15,7 @@ I recently purchased two games:
 - Ghost of Tsushima (Steam) - $29.99
 - Shadow Gambit: The Cursed Crew (Steam) - $7.99
 
-Not a very smart move, considering I already have an enormous backlog. Between our two libraries, we own more than 2,000 games. It took me 26 years to finish 185 games, which works out to roughly seven games per year. At that pace, it would take approximately 285 years to finish everything. Clearly, that is not going to happen.
+Not a very smart move, considering I already have an enormous backlog. Between our two libraries, we own more than 2,000 games. It took me 26 years to finish 185 games, which works out to roughly seven games per year. At that pace, it would take approximately ___285 years___ to finish everything. Clearly, that is not going to happen.
 
 {{<
     figure
