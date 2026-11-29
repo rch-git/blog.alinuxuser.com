@@ -404,3 +404,9 @@ I am also going to stream for my friend. Just updated OBS.
 `Saturday, November 28, 2026, 4:53 PM CST`
 
 Played a lot more. Getting close to the end. Streamed for my friend. It was fun. 
+
+`Saturday, November 28, 2026, 6:50 PM CST`
+
+I am going to finish the quest and then move on to Borderlands 3 for the evening. 
+
+Well, I got a phone call...so here we go. 
