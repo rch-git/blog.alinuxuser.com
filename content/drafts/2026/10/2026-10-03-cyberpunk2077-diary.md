@@ -418,3 +418,41 @@ Done with the phone call. Back into the game.
 `Saturday, November 28, 2026, 9:01 PM CST`
 
 I think I am getting close to the end. I am going to stop for now. I will pick it up tomorrow. 
+
+#### Sunday, November 29, 2026, 7:40 AM CST
+
+I am trying a new morning routine. Workout immediately after waking up, followed by a shower. This leaves the entire day open. On a cold November morning (43F), I got my coffee, and I am ready to start Cyberpunk. All things considered, at this moment in time, life is good. Might as well enjoy it while I am at it.
+
+`Sunday, November 29, 2026, 8:31 AM CST`
+
+Did a side quest. Coffee isn't working. Going to take a nap, but not in the bedroom, just at the desk while I listen to something on YouTube. 
+
+`Sunday, November 29, 2026, 10:23 AM CST`
+
+Napped for 20 minutes, and then spent time on Amazon trying to figure out what to buy for Cyber monday. Didn't buy anything. Decided I wasted enough time, and time to do important work like playing Cyberpunk. 
+
+`Sunday, November 29, 2026, 11:39 AM CST`
+
+I think I am getting close to the end. I will message my friend to see if he can get on stream. 
+
+`Sunday, November 29, 2026, 12:49 PM CST`
+
+Finished eating. Got some coffee, got the heater running...time to get back in. Will stream if my friend is online. 
+
+`Sunday, November 29, 2026, 1:50 PM CST`
+
+I am at a part where the game is very much on rails, and I have to say this is where the gameplay is at its weakest. Gameplay boils down to just walking to where the games want me to walk to, press a button to initiate dialogue, rinse and repeat. The story is interesting, but the game play suffers.
+
+`Sunday, November 29, 2026, 2:12 PM CST`
+
+The roulette game is very interesting. Now I have to wait for Reed to call me. This to me feels more like gameplay padding. That's ok. I will do some side quests.
+
+Got a message from my friend, he will join me on stream. 
+
+`Sunday, November 29, 2026, 4:12 PM CST`
+
+Couldn't finish the game on stream. Friend had to go to sleep. I think I am pretty close to the end. I will play again in a bit. I think I should finish the purchases on Amazon. 
+
+`Sunday, November 29, 2026, 5:22 PM CST`
+
+Bought stuff on Amazon. Now, I am going to get back to Cyberpunk. Plan to make pizza and watch Mission Impossible 7 this evening. Back to work from tomorrow onwards. 
