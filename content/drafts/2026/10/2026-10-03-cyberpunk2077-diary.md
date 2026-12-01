@@ -460,3 +460,13 @@ Bought stuff on Amazon. Now, I am going to get back to Cyberpunk. Plan to make p
 `Sunday, November 29, 2026, 6:42 PM CST`
 
 Time to stop playing for the day. Got almost to the end. Its awesome. Peak game design. Went with Songbird. Have to stop because pizza is ready and time to watch MI7. 
+
+#### Monday, November 30, 2026, 8:05 PM CST
+
+Rare weekday gaming session. Got back from shopping. Ate pizza. Got some pepsi zero next to me. I will play some more now. I got to finish the final mission. Also didn't watch MI7 because I need Paramount+ for it, and I only Amazon Prime for now (free trail), so watched Masters of the Universe instead, and its pretty bad. 
+
+Ok, time to get back into the game. 
+
+`Monday, November 30, 2026, 9:36 PM CST`
+
+Well, it keeps going and going. Can't finish it today either. Have to go to bed. Will try to finish it tomorrow. 
