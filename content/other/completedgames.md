@@ -427,5 +427,7 @@ cover:
   * Friday, October 2, 2026, 10:45:00 PM
 * Project Snowblind
   * Thursday, November 26, 2026, 12:37:00 PM
+* Cyberpunk 2077: Phantom Liberty
+  * Tuesday, December 1, 2026, 10:15:00 PM
 
-__TOTAL: 185__
+__TOTAL: 186__

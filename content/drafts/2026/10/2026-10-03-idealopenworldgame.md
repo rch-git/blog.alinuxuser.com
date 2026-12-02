@@ -21,7 +21,7 @@ The game will be set in the entire continent of United States, parts of northern
 
 The world has to take player actions into consideration in fun and clever ways. For example, if I hunted a lot in a particular region and killed a lot of the native animals, they should become sparse for a while, and there should be signs of hunting. Skeletons, carcasses, etc. The population should return back to normal after a while. If I clear out a bandit camp, it should not become immediately populated like in Far Cry 2. There should be signs of the battle. The outpost could be be taken over by other bad guys, or maybe the good guys would slowly move in, but again, it shouldn't be like Far Cry 5 where defeating an outpost would show a cut scene, and suddenly there is now an ammo vendor etc. It should feel more "organic".
 
-To the extent possible loading screens should be minimized on the PC, if a loading screen is necessary, so be it because we must not let a loading screen stop us from creating a beautiful world. It is more important to create a large map, and let the player experience the world, then to shrink the map to avoid loading screens. 
+To the extent possible loading screens should be minimized on the PC, if a loading screen is necessary, so be it because we must not let a loading screen stop us from creating a beautiful world. It is more important to create a large map, and let the player experience the world, than to shrink the map to avoid loading screens. 
 
 As for the United States, every region should be represented - Eastern seaboard, the Carolinas, the south east (South Carolina, Georgia and Florida), Fairhope, AL should be represented in some manner. Swamps of Louisiana, confederate towns in the south should be show cased in full glory. In this universe, both north and south get along, but they have their subcultures, which is reflected in their architecture, city layouts etc.
 
@@ -54,7 +54,7 @@ Music should be inspired by Assassins Creed Black Flag and Witcher 3. I did like
 
 #### UI/UX
 
-Red Dead Redemption 2 should serve as an example of what not to do. 
+Red Dead Redemption 2 should serve as an example of what not to do. A hot key to disable HUD is a must. This is essential for creating beautiful user generated content. 
 
 #### Platform
 
