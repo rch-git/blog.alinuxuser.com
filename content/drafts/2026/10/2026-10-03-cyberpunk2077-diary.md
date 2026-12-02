@@ -470,3 +470,15 @@ Ok, time to get back into the game.
 `Monday, November 30, 2026, 9:36 PM CST`
 
 Well, it keeps going and going. Can't finish it today either. Have to go to bed. Will try to finish it tomorrow. 
+
+#### Tuesday, December 1, 2026, 8:16 PM CST
+
+Done with dinner and dishes. Going to play again. Two weekdays in a row. Wonder if I am alert because of the Dubby I had in the afternoon. Also have some Sam's cola to keep me company. Let the games begin. 
+
+`Tuesday, December 1, 2026, 9:32 PM CST`
+
+Well, the game is relentless towards the end. I feel like it is overstaying its welcome and now it looks like it crashed. 
+
+`Tuesday, December 1, 2026, 10:14 PM CST`
+
+Finished it. What a wild ride. Time to shut down the computer and go to bed. Got a long day at work tomorrow. 
