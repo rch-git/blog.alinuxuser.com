@@ -22,7 +22,7 @@ title: 'Gaming Backlog'
 17. Cities XL Platinum; 31h 19m
 18. Colin McRae Rally; 10h 21m
 19. Company of Heroes 2; 20h 16m
-20. <span class='green-highlight'>Cyberpunk 2077: Phantom Liberty; 13h 30m</span>
+20. <span class='white-highlight'>Cyberpunk 2077: Phantom Liberty; 13h 30m</span>
 21. Darksiders II: Deathinitive Edition; 27h 50m
 22. Dead Space; 12h 6m
 23. Death Stranding; 57h 42m
@@ -110,7 +110,7 @@ title: 'Gaming Backlog'
 105. Yakuza 4; 31h 4m
 
 __Backlog: 105__
-<span class='white-highlight'>Completed: 6</span>
+<span class='white-highlight'>Completed: 7</span>
 <span class='orange-highlight'>Retired: 1</span>
 <span class='green-highlight'>Now Playing: 4</span>
-__Remaining: 94__
+__Remaining: 93__
