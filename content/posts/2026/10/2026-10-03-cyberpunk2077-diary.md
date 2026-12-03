@@ -107,7 +107,7 @@ V just woke up in his apartment, and Johnny Silverhand wants him to get cigarett
 
 #### Friday, October 16, 2026, 10:17 PM CDT
 
-Went grocery shopping today and picked up some pizza. Played some more. I have to get into Clouds, and I still don't have a bike. The pacing is a problem. I wish I could get moving toward the fun stuff. Right now it is just going places and talking to people.
+Went grocery shopping today and picked up some pizza. Played some more. I have to get into Clouds, and I still don't have a bike. The pacing is a problem. I wish I could get moving toward the fun stuff. Right now I am just going places and talking to people.
 
 I am calling it a night. I will play more tomorrow. I intend to get up early and put more time in. I just need the game to get going. It's a little slow right now.
 
@@ -143,7 +143,7 @@ In Red Dead Redemption 2, the world is the true hero. In Cyberpunk, the world is
 
 `Saturday, October 17, 2026, 4:18 PM CDT`
 
-I decided not to cook. I am going to eat leftovers and cook tomorrow. Back to the game. I will not be able to play next week, because family is visiting, and I set tomorrow aside for Battlefield 6. The strange thing is that I am not as excited about Battlefield as I used to be. I still want to play the Vegas maps, but I am mostly doing it for the footage. Those only-in-Battlefield moments from BF4 just are not a thing anymore.
+I decided not to cook. I am going to eat leftovers and cook tomorrow. Back to the game. I will not be able to play next week, because family is visiting, and I set tomorrow aside for Battlefield 6. The strange thing is that I am not as excited about Battlefield as I used to be. I still want to play the Vegas maps, but I am mostly doing it for the footage. Those only-in-Battlefield moments from BF4 are just not a thing anymore.
 
 Onwards with Cyberpunk.
 
@@ -165,7 +165,7 @@ Calling it a night. I will play Battlefield 6 tomorrow.
 
 #### Monday, October 19, 2026, 8:40 AM CDT
 
-Played Battlefield 6 yesterday. Vegas Strip is a great map. I don't know if I want to spend the time unlocking the new weapons. I will play some more during the week. I won't get much gaming in the following weekend.
+Played Battlefield 6 yesterday. Vegas Strip is a great map. I don't know if I want to spend the time unlocking the new weapons. I will play some more during the week. I won't get much gaming in over the following weekend.
 
 I will play some more now.
 
@@ -487,8 +487,8 @@ I finished it. What a wild ride. Time to shut the computer down and go to bed. I
 
 I wanted to get a few thoughts down on paper before I move on to Borderlands 3. My only complaint is the waiting between quests. I wish they had handled that differently. I don't think I am going to finish the main game again. I am going to queue up Cyberpunk videos on YouTube and binge-watch them.
 
-The final mission felt relentless. The final fight involved a bunch of enemies that ambush you, and in between the fight, the objective changes, but due to sensory overload, I missed that the objective updated and I was supposed to abandon the fight and check on Songbird. I got killed a few couple of times before I realized that the game wants to do something different. This could have been done better.
+The final mission felt relentless. The final fight was a bunch of enemies who ambushed me. During the fight the objective changed, but with all the sensory overload I missed the update. I was supposed to abandon the fight and check on Songbird. I died a few times before I realized the game wanted me to do something else. This could have been handled better.
 
-Phantom Liberty is on par with Blood and Wine as one of the best expansions I ever played. I thoroughly recommend it. The expansion is bigger in size and scope than some full games. A total CD Projekt Red victory.
+Phantom Liberty is on par with Blood and Wine as one of the best expansions I've ever played. I thoroughly recommend it. The expansion is bigger in size and scope than some full games. A total CD Projekt Red victory.
 
 I look forward to Witcher 4 and Cyberpunk 2. 
