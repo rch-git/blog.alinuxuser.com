@@ -487,6 +487,8 @@ I finished it. What a wild ride. Time to shut the computer down and go to bed. I
 
 I wanted to get a few thoughts down on paper before I move on to Borderlands 3. My only complaint is the waiting between quests. I wish they had handled that differently. I don't think I am going to finish the main game again. I am going to queue up Cyberpunk videos on YouTube and binge-watch them.
 
-The final mission felt relentless because the objective was to check on Songbird, and the enemies were impossible to kill, but I stayed and fought. In the middle of it, I didn't notice that the objective had changed. They could have made that clearer.
+The final mission felt relentless. The final fight involved a bunch of enemies that ambush you, and in between the fight, the objective changes, but due to sensory overload, I missed that the objective updated and I was supposed to abandon the fight and check on Songbird. I got killed a few couple of times before I realized that the game wants to do something different. This could have been done better.
+
+Phantom Liberty is on par with Blood and Wine as one of the best expansions I ever played. I thoroughly recommend it. 
 
 This is on par with Blood and Wine, in my opinion. It is absolutely one of the best games ever made. The expansion is bigger in size and scope than some full games. A total CD Projekt Red victory.
