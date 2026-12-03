@@ -489,6 +489,6 @@ I wanted to get a few thoughts down on paper before I move on to Borderlands 3. 
 
 The final mission felt relentless. The final fight involved a bunch of enemies that ambush you, and in between the fight, the objective changes, but due to sensory overload, I missed that the objective updated and I was supposed to abandon the fight and check on Songbird. I got killed a few couple of times before I realized that the game wants to do something different. This could have been done better.
 
-Phantom Liberty is on par with Blood and Wine as one of the best expansions I ever played. I thoroughly recommend it. 
+Phantom Liberty is on par with Blood and Wine as one of the best expansions I ever played. I thoroughly recommend it. The expansion is bigger in size and scope than some full games. A total CD Projekt Red victory.
 
-This is on par with Blood and Wine, in my opinion. It is absolutely one of the best games ever made. The expansion is bigger in size and scope than some full games. A total CD Projekt Red victory.
+I look forward to Witcher 4 and Cyberpunk 2. 
