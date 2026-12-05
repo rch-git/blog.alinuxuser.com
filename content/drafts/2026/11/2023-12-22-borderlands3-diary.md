@@ -20,3 +20,9 @@ Finished the first mission. Took a break, and now I am back. We are playing coop
 `Friday, November 27, 2026, 9:07 PM CST`
 
 Graphics and gameplay are an improvement. Inventory is not as horrible. I am liking the game so far. Going to call it a night and pick up the game tomorrow. 
+
+#### Thursday, December 3, 2026, 5:24 PM CST
+
+Another quick weekday session. I finished Phantom Liberty a couple of days ago. Time to make Borderlands 3 my main game on `ARROWLAKE`. 
+
+I will play some side content for now. 
