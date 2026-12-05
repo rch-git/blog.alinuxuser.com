@@ -26,3 +26,15 @@ Graphics and gameplay are an improvement. Inventory is not as horrible. I am lik
 Another quick weekday session. I finished Phantom Liberty a couple of days ago. Time to make Borderlands 3 my main game on `ARROWLAKE`. 
 
 I will play some side content for now. 
+
+#### Saturday, December 5, 2026, 3:07 PM CST
+
+Didn't play any games for a few days. Going to play more now. Went to an opera yesterday. It was fun. Didn't get a chance to play anything at all yesterday after I got back because I Was too tried. 
+
+Woke up super late at 1030AM. Had a very lazy morning. Got my coffee and ready to start some BL3. 
+
+Not a fan of the heroes available. I wish I could go with the soldier. 
+
+`Saturday, December 5, 2026, 3:48 PM CST`
+
+Got my first death. It feels like Borderlands 3 is a better game in almost every way compared to Borderlands 2. 
