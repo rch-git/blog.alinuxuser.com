@@ -37,4 +37,14 @@ Not a fan of the heroes available. I wish I could go with the soldier.
 
 `Saturday, December 5, 2026, 3:48 PM CST`
 
-Got my first death. It feels like Borderlands 3 is a better game in almost every way compared to Borderlands 2. 
+Got my first death. It feels like Borderlands 3 is a better game in almost every way compared to Borderlands 2. I am told that the story in BL3 is worse, but I wouldn't know. I hardly pay any attention to story in most games. 
+
+I have a feeling I might enjoy this game compared to the previous games. I didn't think BL1 was all that great. 
+
+`Saturday, December 5, 2026, 5:51 PM CST`
+
+Took a break to eat food. I am going to play for an hour and then go work out. I might even play a little bit of Homefront later in the evening. I have not played that game in a long time. Its still installed on `SKYLAKE`. 
+
+`Saturday, December 5, 2026, 7:28 PM CST`
+
+Did some side missions. There is a tornado watch right now. Won't risk it. Will shut down my computer. 
