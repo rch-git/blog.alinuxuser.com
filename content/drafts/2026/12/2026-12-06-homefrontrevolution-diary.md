@@ -14,4 +14,8 @@ The game looks very good. Its very functional...but there is something about the
 
 I had to adjust the brightness on the display because the dark areas are way too dark, and I am sure this is not intentional. At this point, I don't think I will retire this game.
 
-The main mission I am playing right now involves raising the morale of the citizens by completing certain objectives. This is about as by the numbers as it gets. 
+The main mission I am playing right now involves raising the morale of the citizens by completing certain objectives. This is about as by the numbers as it gets.
+
+`Sunday, December 6, 2026, 10:13 AM CST`
+
+I think I can see why the game didn't do well. The gameplay is boring. Pity. The game looks very good. 
