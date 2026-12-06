@@ -12,4 +12,6 @@ Steam tells me that I last played this game on Dec 20, 2025. I still have it ins
 
 The game looks very good. Its very functional...but there is something about the gameplay. Its hard to pinpoint. So far, there is nothing particularly wrong with the game. Its very functional. 
 
-I had to adjust the brightness on the display because the dark areas are way too dark, and I am sure this is not intentional. At this point, I don't think I will retire this game. 
+I had to adjust the brightness on the display because the dark areas are way too dark, and I am sure this is not intentional. At this point, I don't think I will retire this game.
+
+The main mission I am playing right now involves raising the morale of the citizens by completing certain objectives. This is about as by the numbers as it gets. 
