@@ -18,4 +18,4 @@ The main mission I am playing right now involves raising the morale of the citiz
 
 `Sunday, December 6, 2026, 10:13 AM CST`
 
-I think I can see why the game didn't do well. The gameplay is boring. Pity. The game looks very good. 
+I think I can see why the game didn't do well. The gameplay is boring. Pity. The game looks very good. I will work out for a while, eat and then spend the day today playing this game. I will decide if I want to continue or not. My opinion on the game changed in the last hour. 
