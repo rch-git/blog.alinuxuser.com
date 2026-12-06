@@ -26,3 +26,33 @@ Graphics and gameplay are an improvement. Inventory is not as horrible. I am lik
 Another quick weekday session. I finished Phantom Liberty a couple of days ago. Time to make Borderlands 3 my main game on `ARROWLAKE`. 
 
 I will play some side content for now. 
+
+#### Saturday, December 5, 2026, 3:07 PM CST
+
+Didn't play any games for a few days. Going to play more now. Went to an opera yesterday. It was fun. Didn't get a chance to play anything at all yesterday after I got back because I Was too tried. 
+
+Woke up super late at 1030AM. Had a very lazy morning. Got my coffee and ready to start some BL3. 
+
+Not a fan of the heroes available. I wish I could go with the soldier. 
+
+`Saturday, December 5, 2026, 3:48 PM CST`
+
+Got my first death. It feels like Borderlands 3 is a better game in almost every way compared to Borderlands 2. I am told that the story in BL3 is worse, but I wouldn't know. I hardly pay any attention to story in most games. 
+
+I have a feeling I might enjoy this game compared to the previous games. I didn't think BL1 was all that great. 
+
+`Saturday, December 5, 2026, 5:51 PM CST`
+
+Took a break to eat food. I am going to play for an hour and then go work out. I might even play a little bit of Homefront later in the evening. I have not played that game in a long time. Its still installed on `SKYLAKE`. 
+
+`Saturday, December 5, 2026, 7:28 PM CST`
+
+Did some side missions. There is a tornado watch right now. Won't risk it. Will shut down my computer. 
+
+`Saturday, December 5, 2026, 9:09 PM CST`
+
+Tornado watch appears to be over, and I do not hear any thunder outside, so I want to play some more. 
+
+`Saturday, December 5, 2026, 9:56 PM CST`
+
+Done for the night. Did quite a few side missions. Will play main missions tomorrow. I never played Homefront today. Might do so tomorrow. 
