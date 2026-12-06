@@ -48,3 +48,11 @@ Took a break to eat food. I am going to play for an hour and then go work out. I
 `Saturday, December 5, 2026, 7:28 PM CST`
 
 Did some side missions. There is a tornado watch right now. Won't risk it. Will shut down my computer. 
+
+`Saturday, December 5, 2026, 9:09 PM CST`
+
+Tornado watch appears to be over, and I do not hear any thunder outside, so I want to play some more. 
+
+`Saturday, December 5, 2026, 9:56 PM CST`
+
+Done for the night. Did quite a few side missions. Will play main missions tomorrow. I never played Homefront today. Might do so tomorrow. 
