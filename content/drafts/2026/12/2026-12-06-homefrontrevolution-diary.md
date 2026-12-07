@@ -29,7 +29,7 @@ I want to finish the main mission that I am on.
 
 `Sunday, December 6, 2026, 6:05 PM CST`
 
-I finally understood how the game works, and it's very shallow. I can see why it flopped. There is a lot of gameplay padding. There are so many half-baked systems in the game. It's not easy to implement so many systems and make them meaningful and fun.
+Streamed for ~3 hours on YouTube. I finally understood how the game works, and it's very shallow. I can see why it flopped. There is a lot of gameplay padding. There are so many half-baked systems in the game. It's not easy to implement so many systems and make them meaningful and fun.
 
 I am not doing any side missions. I am making a beeline from one main mission to the next.
 
