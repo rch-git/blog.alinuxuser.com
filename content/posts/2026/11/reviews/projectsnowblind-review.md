@@ -1,7 +1,12 @@
 ---
 title: 'Project Snowblind (PC) Review'
 date: 2026-11-26T13:25:08
-draft: true
+draft: false
+cover:
+  image: "https://cdn.jsdelivr.net/gh/rch-git/staticcontent@master/images/projectsnowblind-review/02-projectsnowblind-review.jpg"
+  alt: 'Project Snowblind'
+  caption: 'Project Snowblind'
+  relative: false # ← explicit for static folder images
 tags: ["game review"]
 ---
 _Finished this game on Thursday, November 26, 2026, at 12:37 PM._
