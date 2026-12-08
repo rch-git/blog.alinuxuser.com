@@ -26,3 +26,23 @@ It definitely had potential, but the clunky mechanics and washed-out graphics ma
 I only played it because it is so short. If it had been a longer game, I would have given up around the three-hour mark. Literally everything about it feels clunky. Half-Life came out years earlier, and that game plays better than this.
 
 It is an interesting experiment, I suppose, but I would not recommend buying it.
+
+| Component | Specification |
+|---|---|
+| Processor | Intel Core i7-4790K 4.00GHz |
+| CPU Cooler | Cooler Master Hyper 212 Air Cooler |
+| Thermal Compound | Arctic Silver Thermal Paste - 3.5g |
+| Motherboard | MSI B85-G43 GAMING LGA1150 (MS-7816) |
+| Memory | Corsair Vengeance 24GB (8x3) PC3-12800 DDR3 SDRAM |
+| Boot Drive | Samsung SSD 840 EVO 250GB |
+| Storage Drive 1 | Western Digital 1TB 7200RPM SATA HDD (WD10EZEX-08M2NA0) |
+| Video Card | EVGA GTX 1070 Ti FTW Ultra Silent Gaming ACX 3.0 (08G-P4-6678) 8GB |
+| Case | Corsair Graphite Series Black 230T |
+| Power Supply | CORSAIR RM850 850 W ATX 80 PLUS GOLD Modular PSU |
+| Operating System | Microsoft Windows 10 Professional (x64) Build 19045.6466 (22H2) |
+| Primary Display | Acer P243W 1920 x 1200 60Hz |
+| Display 2 | DELL P2314H 1920 x 1080 60Hz |
+| Optical Drive | LG HL-DT-ST DVDRAM GH24NS90 |
+| Keyboard | Corsair K70R Cherry MX Red |
+| Mouse | Glorious Model O White (Renewed) |
+| Headset | Razer BlackShark V2 |
