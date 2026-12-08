@@ -4,7 +4,7 @@ date: 2026-10-28T05:48:10
 draft: false
 tags: ["game review", "tomb raider"]
 ---
-*Finished this game on Tuesday, April 30, 2019, 7:31:00 PM*
+*Finished this game on `Tuesday, April 30, 2019, 7:31:00 PM`.*
 
 Tomb Raider: Legend is a special game for me. When the demo was released a little over 20 years ago, I remember waiting hours for it to download over my 48 Kbps internet connection. It was worth it. The demo was great and felt like proof that Tomb Raider had finally redeemed itself after the disappointments of Chronicles and Angel of Darkness.
 
