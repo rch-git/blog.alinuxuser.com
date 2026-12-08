@@ -7,12 +7,12 @@ tags: ["game diary"]
 
 #### Monday, November 9, 2026, 6:07 AM CST
 
-Installing Project Snowblind (via Steam) on IVYBRIDGE. Might stream this game if my friend joins me online. This will be my weekday game. 
+Installing Project Snowblind (via Steam) on `IVYBRIDGE`. Might stream this game if my friend joins me online. This will be my weekday game. 
 
 
 #### Saturday, November 14, 2026, 4:16 PM CST
 
-About to start playing and streaming this game on IVYBRIDGE. Let's see if this 10-plus-year-old machine can handle this game. 
+About to start playing and streaming this game on `IVYBRIDGE`. Let's see if this 10-plus-year-old machine can handle this game. 
 
 `Saturday, November 14, 2026, 4:44 PM CST`
 
@@ -174,3 +174,23 @@ The last levels totally remind me of Deus Ex. I also think the save system is ve
 Well, I accidentally finished the game. I didn't mean to. I wanted to wait for my friend to be online. I thought I would get to the final checkpoint and save, but the game ended abruptly. 
 
 Time to go back to Phantom Liberty. 
+
+| Component | Specification |
+|---|---|
+| Processor | Intel Core i7-4790K 4.00GHz |
+| CPU Cooler | Cooler Master Hyper 212 Air Cooler |
+| Thermal Compound | Arctic Silver Thermal Paste - 3.5g |
+| Motherboard | MSI B85-G43 GAMING LGA1150 (MS-7816) |
+| Memory | Corsair Vengeance 24GB (8x3) PC3-12800 DDR3 SDRAM |
+| Boot Drive | Samsung SSD 840 EVO 250GB |
+| Storage Drive 1 | Western Digital 1TB 7200RPM SATA HDD (WD10EZEX-08M2NA0) |
+| Video Card | EVGA GTX 1070 Ti FTW Ultra Silent Gaming ACX 3.0 (08G-P4-6678) 8GB |
+| Case | Corsair Graphite Series Black 230T |
+| Power Supply | CORSAIR RM850 850 W ATX 80 PLUS GOLD Modular PSU |
+| Operating System | Microsoft Windows 10 Professional (x64) Build 19045.6466 (22H2) |
+| Primary Display | Acer P243W 1920 x 1200 60Hz |
+| Display 2 | DELL P2314H 1920 x 1080 60Hz |
+| Optical Drive | LG HL-DT-ST DVDRAM GH24NS90 |
+| Keyboard | Corsair K70R Cherry MX Red |
+| Mouse | Glorious Model O White (Renewed) |
+| Headset | Razer BlackShark V2 |
