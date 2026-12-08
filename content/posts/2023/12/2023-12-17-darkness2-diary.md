@@ -1,6 +1,6 @@
 ---
 title: 'Darkness II Diary'
-date: 2026-12-08T05:21:02
+date: 2023-12-17T20:12:02
 draft: false
 tags: ["game diary", "darkness"]
 ---
