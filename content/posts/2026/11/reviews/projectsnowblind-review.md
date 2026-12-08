@@ -9,7 +9,7 @@ cover:
   relative: false # ← explicit for static folder images
 tags: ["game review"]
 ---
-_Finished this game on Thursday, November 26, 2026, at 12:37 PM._
+*Finished this game on `Thursday, November 26, 2026, 12:37:00 PM`.*
 
 I purchased this game on March 24, 2022, for $0.89 on Steam. It is worth that price.
 
