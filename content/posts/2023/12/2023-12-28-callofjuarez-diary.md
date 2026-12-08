@@ -2,7 +2,7 @@
 title: 'Call of Juarez Diary'
 date: 2023-12-21T19:55:14
 draft: false
-tags: ["game diary"]
+tags: ["game diary", "call of juarez"]
 ---
 #### Thursday, December 21, 2023, 7:55 PM CST
 
