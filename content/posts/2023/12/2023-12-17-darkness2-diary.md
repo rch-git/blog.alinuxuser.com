@@ -6,71 +6,71 @@ tags: ["game diary", "darkness"]
 ---
 #### Sunday, December 17, 2023, 8:12 PM CST
 
-Darkness II had a wonderful start. Game is set in NYC. Start reminded me of a good mobster movie and doesn't waste too much time. Loved the action, which is brutal. Love that this game has minimal interface at times. Really shows the art style. Which is very good. Pressing backspace will show mirrors edge like trail to the objective. Very cool.
+The Darkness II had a wonderful start. The game is set in NYC. The opening reminded me of a good mobster movie, and it doesn't waste too much time. I loved the action, which is brutal. I also love that the interface is minimal at times. It really shows off the art style, which is very good. Pressing Backspace shows a Mirror's Edge-like trail to the objective. Very cool.
 
-Worked fine on 2560x1440. There is no borderless windowed mode. Controls will take some getting used to. Surprised there is no sequel on the PC. We need a Doom like sequel to this game.
+It worked fine at 2560x1440. There is no borderless windowed mode. The controls will take some getting used to. I'm surprised there is no sequel on PC. We need a Doom-like sequel to this game.
 
-Jackie and his girlfriend story is getting a little boring. I don't like hallucinations in games. Didn't like it Max Payne, don't like it here. 
+Jackie and his girlfriend's story is getting a little boring. I don't like hallucinations in games. I didn't like them in Max Payne, and I don't like them here. 
 
 #### Monday, December 18, 2023, 4:03 PM CST
 
-Combat holds up. There are a lot of design choices that are a product of its time. Blurry visuals, weird weapon wheel (because the game is made for the controller). 
+The combat holds up. A lot of the design choices are a product of their time: blurry visuals, and a weird weapon wheel because the game was made for a controller.
 
-There are parts of the game where the visual bloom is too bright and its not even possible to see what is going on. This was the phase where video games felt the need to cram in as much obnoxious effects as possible to make the game more cinematic. Playing it now, its way too jarring and it really hinders the enjoyment of the game. 
+There are parts of the game where the bloom is so bright that it's not even possible to see what is going on. This was the era when games crammed in as many obnoxious effects as possible to look more cinematic. Playing it now, the bloom is way too jarring, and it really hurts the game.
 
-Checkpoints are well paced so far. 
+The checkpoints are well paced so far.
 
-Asylum sections are boring. Its like a fetch quest. They should have made this kind of sections a cut scene. What is the point of making it a part of the game when I have absolutely no agency on how I proceed? The only option I have is to walk to a location and press the button they want me to press. 
+The asylum sections are boring. It's like a fetch quest. They should have made these sections a cutscene. What is the point of making this part of the game when I have absolutely no agency over how I proceed? The only option I have is to walk to a location and press the button they want me to press.
 
-Also interact key is mapped to '1'. I don't know why they did that. 
+Also, the interact key is mapped to 1. I don't know why they did that.
 
-I picked this up as a part of a 2k bundle back in 2016 for $1. That bundle contained other games as well. 
+I picked this up as part of a 2K bundle back in 2016 for $1. That bundle included other games as well.
 
-The weapon system is beyond irritating. You keep running out of ammo, and the screen is a blurry mess, and to add to this, there are enemies that snatch a weapon away from you. 
+The weapon system is beyond irritating. You keep running out of ammo, the screen is a blurry mess, and enemies can snatch your weapon away.
 
-This boss fight in the cemetery is a perfect example. The screen is blurry, i have no real control over my weapon because I could lose it any moment, and at any given moment there is so much random stuff happening that it is hard to focus. 
+The cemetery boss fight is a perfect example. The screen is blurry, I have no real control over my weapon because I could lose it at any moment, and so much random stuff is happening that it is hard to focus.
 
-Easily the worst part of this is the blurry visuals whenever there is light. Its almost impossible to see what is going on. 
+Easily the worst part is the blurry visuals whenever there is light. It's almost impossible to see what is going on.
 
 I don't know who decided this is good gameplay...
 
-I can also see that sometimes developer create these frustrating segments to pad the length of the game. Very cheap way to prolong the game. Make you feel like you are getting your money's worth. 
+Developers sometimes create these frustrating segments to pad the length of the game. It's a cheap way to drag things out and make you feel like you are getting your money's worth. 
 
 #### Tuesday, December 19, 2023, 6:24 PM CST
 
-There is this ability to grab the darkling and throw it at enemies. Pretty cool. However, the darkling has a mind of its own and will run off in a random direction, right when I needed it. Annoying. 
+You can grab a Darkling and throw it at enemies. Pretty cool. However, the Darkling has a mind of its own and will run off in a random direction right when I need it. Annoying.
 
-I am having a hard time getting used to the weapon system. Its clearly made for the consoles, and its super annoying to have to deal with. 
+I'm having a hard time getting used to the weapon system. It's clearly made for consoles, and it's super annoying to deal with.
 
-The theme park level is interesting, but the light sources get annoying. That's the problem with this game. 
+The theme park level is interesting, but the light sources get annoying. That's the problem with this game.
 
-Two steps forward one step back. 
+Two steps forward, one step back.
 
-There are enemies that pull your equipped weapon away from your hands, and you cant do anything about it. You will be left defenseless in the heat of battle. 
+There are enemies that pull your equipped weapon out of your hands, and you can't do anything about it. You will be left defenseless in the heat of battle.
 
-It takes rare talent to create a game where you have the power of darkness, and you cannot be killed, but in order to progress, you have to play it like a cover shooter instead of wreaking havoc like you really want to. 
+It takes a rare talent to create a game where you have the power of darkness and cannot be killed, but still have to play it like a cover shooter to progress, instead of wreaking havoc the way you want to.
 
-It frustrates me because I know there is a great game underneath dying to come out. Imagine if they turned doom into a cover shooter. That's what this feels like to me. 
+It frustrates me because I know there is a great game underneath, dying to come out. Imagine if they turned Doom into a cover shooter. That's what this feels like to me.
 
-You have to press E to eat hearts, which will give you health. E also picks up weapons on the ground. If you are not careful, you will end up losing your favorite weapon and pick up some random weapon without even realizing. 
+You have to press E to eat hearts, which gives you health. E also picks up weapons on the ground. If you are not careful, you will lose your favorite weapon and pick up some random one without even realizing it. 
 
 #### Thursday, December 21, 2023, 6:27 PM CST
 
 Well, I finished the game. 
 
-The ending was definitely interesting. There is room for a sequel here, but I don't think it was ever made. 
+The ending was definitely interesting. There is room for a sequel, but I don't think one was ever made.
 
-I was hoping that the ending wouldn't be a frustrating mess that console ports from that era tend to be, and I am happy to say that its not. While the ending was not easy, it was not frustrating. 
+I was hoping the ending wouldn't be the frustrating mess that console ports from that era tend to be, and I'm happy to say that it isn't. It was not easy, but it was not frustrating.
 
-I wonder what would have happened had I chosen to stay in the asylum. Will look at it on YouTube. 
+I wonder what would have happened if I had chosen to stay in the asylum. I'll look it up on YouTube.
 
-Towards the end of the game, you get to use the model 1887 shotgun. Reminded me of Hardline. It was also fun to use. 
+Towards the end of the game, you get to use the Model 1887 shotgun. It reminded me of Hardline, and it was fun to use.
 
-The weapons in hell were interesting. They look different, but handle just the same as regular weapons. 
+The weapons in hell were interesting. They look different, but they handle just the same as the regular weapons.
 
-I think a modern Darkness game has a lot of potential. In the hands of a talented developers this could be an amazing game. Someone like Rockstar (I hate to say this) can make an amazing game out of this. They know how to tell stories. 
+I think a modern Darkness game has a lot of potential. In the hands of talented developers, this could be an amazing game. Someone like Rockstar (I hate to say this) can make an amazing game out of it. They know how to tell stories.
 
-I am glad I played this game. I had fun. I would recommend buying this for $2 if it can be found. 
+I am glad I played this game. I had fun. I would recommend buying it for $2 if you can find it. 
 
 | Component | Specification |
 |---|---|
