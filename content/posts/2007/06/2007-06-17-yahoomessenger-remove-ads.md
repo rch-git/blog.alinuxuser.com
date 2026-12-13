@@ -2,7 +2,7 @@
 title: 'Remove Ads in Yahoo Messenger'
 date: 2007-06-17T10:43:00
 draft: false
-tags: ["tech"]
+tags: ["guide"]
 ---
 Yahoo! Messenger 7.5 and Yahoo! Messenger with Voice 8 is the install messaging client from Yahoo! which now able to exchange and send instant messages to Windows Live Messenger’s users. Like Windows Live Messenger, Yahoo! Messenger has all the best features, with lots of advertisements and animated ads. If you don’t like the ads and wants no ads on Yahoo! Messenger window, there are few ways that allow you to remove the advertisements.
 
