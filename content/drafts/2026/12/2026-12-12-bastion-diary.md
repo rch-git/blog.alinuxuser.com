@@ -2,7 +2,7 @@
 title: 'Bastion Diary'
 date: 2026-12-12T19:41:43
 draft: true
-tags: ["game diary"]
+tags: ["game diary", "bastion"]
 ---
 #### Saturday, December 12, 2026, 7:42 PM CST
 
