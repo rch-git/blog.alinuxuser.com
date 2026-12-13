@@ -2,7 +2,7 @@
 title: ' Yahoo! Mail - Still a train wreck'
 date: 2012-12-04T10:01:00
 draft: false
-tags: ["yahoo"]
+tags: ["tech"]
 ---
  I have been a user of Yahoo! since 2001. Back in the day, I used to love this service, and I don't remember the ads being intrusive at all. I wasn't a huge fan of the interface, but it was functional, so I didn't really care to switch to Gmail.
 

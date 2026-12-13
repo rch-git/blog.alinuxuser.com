@@ -2,7 +2,7 @@
 title: 'My Windows 8 Preview Impressions'
 date: 2012-03-18T20:44:00
 draft: false
-tags: ["windows"]
+tags: ["tech"]
 cover:
   image: "https://cdn.jsdelivr.net/gh/rch-git/staticcontent@master/images/windows8previewimpressions/00-windows8previewimpressions.jpg"
   alt: 'Windows 8 Full Screen Start Menu'
