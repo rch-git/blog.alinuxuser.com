@@ -58,7 +58,7 @@ title: 'Gaming Backlog'
 53. Hidden & Dangerous: Action Pack; 19h 7m
 54. Hitman; 18h 33m
 55. Hitman: Blood Money; 13h 37m
-56. <span class='green-highlight'>Homefront: The Revolution; 12h 3m</span>
+56. <span class='orange-highlight'>Homefront: The Revolution; 12h 3m</span>
 57. James Bond 007: Blood Stone; 6h 24m
 58. Just Cause 4; 25h 5m
 59. Mafia; 17h 38m
@@ -111,6 +111,6 @@ title: 'Gaming Backlog'
 
 __Backlog: 105__
 <span class='white-highlight'>Completed: 7</span>
-<span class='orange-highlight'>Retired: 1</span>
+<span class='orange-highlight'>Retired: 2</span>
 <span class='green-highlight'>Now Playing: 4</span>
-__Remaining: 93__
+__Remaining: 92__
