@@ -49,7 +49,7 @@ I just played the stealth mission, and it's really boring. This mission might ma
 
 I did not get to play any games all week. I am going to back up the saves and retire this game. I think my next game is going to be Bastion. 
 
-### SKYLAKE
+##### SKYLAKE
 
 | Component | Specification |
 |---|---|
