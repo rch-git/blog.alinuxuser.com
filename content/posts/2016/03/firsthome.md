@@ -2,7 +2,7 @@
 date: '2016-03-19T20:43:00'
 draft: false
 title: 'Buying our first home'
-tags: ["real estate", "home purchase"]
+tags: ["finance"]
 ---
 We closed on our first home on Friday December 18, 2015. The final price of the home was $167,700. We made a 20% down payment, and paid an additional $1257.77 towards the closing cost. The process was easier than I had anticipated, and we found just the kind of house we wanted.
 
