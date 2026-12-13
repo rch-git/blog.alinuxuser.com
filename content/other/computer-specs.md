@@ -73,7 +73,8 @@ tags: ["hardware"]
 | CPU Cooler | Corsair Hydro Series H60 (2018) 120mm Liquid CPU Cooler |
 | Thermal Compound | Noctua NT-H1 High-Performance TIM - 3.5g |
 | Motherboard | MSI Z170A GAMING M5 LGA 1151 (MS-7977) |
-| Memory | G.SKILL Ripjaws V Series 64GB (4 x 16GB) 288-Pin DDR4 3200 (PC4 25600) |
+| Memory | G.Skill 16GB PC4-19200 DDR4 SDRAM F4-2400C15-16GVR x2 |
+| Memory | Corsair 8GB PC4-19200 DDR4 SDRAM CMK16GX4M2A2400C16 x2 |
 | Boot Drive | Samsung SSD 850 EVO 500GB SSD |
 | Storage Drive 1 | WDC WD10EZEX-08WN4A0 1000GB HDD |
 | Storage Drive 2 | Samsung SSD 850 EVO 500GB SSD |
