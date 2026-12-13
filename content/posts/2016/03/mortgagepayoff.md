@@ -2,7 +2,7 @@
 date: '2016-03-08T22:12:00'
 draft: false
 title: 'To pay off the house or not pay off the house, that is the question.'
-tags: ["real estate", "debt"]
+tags: ["finance"]
 ---
 I am in a very fortunate situation of having enough cash reserves to pay off the house this instant. Of course, if I were to do that, I will have very little cash on hand. I will still not be penniless, because I still have my very modest retirement fund, but that’s not something I can rely on for my immediate needs.
 

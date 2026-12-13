@@ -1,8 +1,8 @@
 ---
-title: 'Homefront Revolution Diary'
+title: 'Homefront: The Revolution Diary'
 date: 2026-12-06T07:06:12
 draft: false
-tags: ["game diary"]
+tags: ["game diary", "homefront"]
 ---
 
 #### Sunday, December 6, 2026, 7:30 AM CST
@@ -49,7 +49,7 @@ I just played the stealth mission, and it's really boring. This mission might ma
 
 I did not get to play any games all week. I am going to back up the saves and retire this game. I think my next game is going to be Bastion. 
 
-### SKYLAKE
+##### SKYLAKE
 
 | Component | Specification |
 |---|---|

@@ -2,7 +2,6 @@
 date: '2008-07-20T00:00:00'
 draft: false
 title: 'Moving Out Update'
-tags: ["levelup"]
 ---
 I have lived in my city for 25 years so far, and it's time to move out. I am going to a different place, to start a different life. The reason for my absence on GameSpot is because I have been extremely busy trying to sort things out. In less than 12 hours, my entire life will change.
 
