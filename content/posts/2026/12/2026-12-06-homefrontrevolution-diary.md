@@ -1,7 +1,7 @@
 ---
 title: 'Homefront Revolution Diary'
 date: 2026-12-06T07:06:12
-draft: true
+draft: false
 tags: ["game diary"]
 ---
 
