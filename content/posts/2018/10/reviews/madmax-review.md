@@ -2,7 +2,7 @@
 title: 'Mad Max (PC) Review'
 date: 2018-10-09T06:29:00
 draft: false
-tags: ["game review", "mad max"]
+tags: ["game review"]
 ---
 Mad Max is a third person, open world, action game developed by Avalanche Studios (the studio behind the excellent Just Cause series), and published by Warner Bros. (Batman,  series).
 
