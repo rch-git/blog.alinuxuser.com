@@ -2,7 +2,7 @@
 title: 'Homefront: The Revolution Diary'
 date: 2026-12-06T07:06:12
 draft: false
-tags: ["game diary", "homefront"]
+tags: ["game diary"]
 ---
 
 #### Sunday, December 6, 2026, 7:30 AM CST

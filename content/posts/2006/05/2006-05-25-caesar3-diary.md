@@ -2,7 +2,7 @@
 date: '2006-05-27T00:00:00'
 draft: false
 title: 'Caesar 3 Diary'
-tags: ["game diary"]
+tags: ["game diary", "caesar"]
 ---
 
 #### Saturday, May 27, 2006, 3:01 PM

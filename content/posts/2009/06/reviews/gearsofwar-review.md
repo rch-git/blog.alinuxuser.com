@@ -2,7 +2,7 @@
 date: 2009-06-27T00:00:00
 draft: false
 title: 'Gears of War (PC) Review'
-tags: ["gears of war", "game review"]
+tags: ["game review"]
 ---
 I finished this game on Wednesday, June 17, 2009, 10:09:00 PM. This review was first published on GameSpot on June 27, 2009.
 
