@@ -2,7 +2,7 @@
 title: ' GUN (PC) Review'
 date: 2023-01-28T18:35:00
 draft: false
-tags: ["game review", "gun"]
+tags: ["game review"]
 ---
 
 I first played this game in 2009, and I never ended up finishing it. I recently picked up the GOG version and I beat the game. The game is fun for the most part, but there are aspects that really set it back.
