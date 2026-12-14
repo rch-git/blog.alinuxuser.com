@@ -2,7 +2,7 @@
 date: 2010-05-01T00:00:00
 draft: false
 title: 'BioShock (PC) Review'
-tags: ["bioshock", "game review"]
+tags: ["game review"]
 ---
 _I finished this game on `Tuesday, February 16, 2010, 9:45:00 PM`. This review was first published on Saturday, May 1, 2010._
 

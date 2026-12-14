@@ -2,7 +2,7 @@
 title: 'Helldorado Diary'
 date: 2026-11-26T15:42:24
 draft: true
-tags: ["game review"]
+tags: ["game diary"]
 ---
 
 #### Thursday, November 26, 2026, 3:42 PM CST
@@ -11,4 +11,4 @@ Installed this game on steam, and it just doesn't even startup. Got to troublesh
 
 #### Friday, November 27, 2026, 7:47 AM CST
 
-Got the game working on IVYBRIDGE. I don't know when I am going to play this. I think I will play Phantom Liberty today. I wrote a Steam guide to get the game running on modern machines. If the guide is approved, I will email the Github user that created the executable that makes the game work. 
+Got the game working on `IVYBRIDGE`. I don't know when I am going to play this. I think I will play Phantom Liberty today. I wrote a Steam guide to get the game running on modern machines. If the guide is approved, I will email the Github user that created the executable that makes the game work. 

@@ -2,7 +2,7 @@
 title: "Firewatch (PC) Review"
 date: 2021-10-13T07:18:00
 draft: false
-tags: ["game review", "firewatch"]
+tags: ["game review"]
 ---
 This is not a feeble attempt to be a contrarian, but I fail to see how this game has received overwhelmingly positive reviews. It is possible that I am missing something?I don't see how. Allow me elaborate.
 
