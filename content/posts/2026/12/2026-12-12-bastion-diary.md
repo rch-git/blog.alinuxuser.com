@@ -54,7 +54,7 @@ I took a break and got a slice of Sam's pizza. I am going to play more.
 
 `Sunday, December 13, 2026, 5:40 PM CST`
 
-I finished the game. It's a solid game. The end game wasn't as great, and I felt like it overstayed its welcome.
+I finished the game. It's a solid game. The end game wasn't as great, and I felt like it overstayed its welcome. There are levels where the screen is very saturated with effects, and especially the screen shake which I did not like. They could have done a better job here.
 
 I think it's worth playing. Recommend paying around $5. I finished it in 6.9 hours. Now on to the next game, perhaps Borderlands 3.
 
