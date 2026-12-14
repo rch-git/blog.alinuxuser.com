@@ -2,6 +2,7 @@
 date: 2026-04-18T10:58:56
 draft: false
 title: 'RoboCop Rogue City Diary'
+tags: ["robocop", "game diary"]
 ---
 #### Apr 05, 2026 Sunday 03:29:01 PM
 
