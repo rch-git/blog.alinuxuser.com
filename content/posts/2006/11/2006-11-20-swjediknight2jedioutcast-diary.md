@@ -15,23 +15,23 @@ I suppose it's unfortunate. This situation reminds me of No One Lives Forever, o
 
 However, I am happy that I finally got around to playing this game. It's fantastic, and I recommend this game to every fan of FPS games, even if you don't like Star Wars.
 
-#### Tuesday, November 21, 2006, 12:03 PM CST
+#### Tuesday, November 21, 2006, 12:03 PM
 
 I think the best part about the Force is that it will replenish on its own. I have finished stage 11 of the game, and I found that the saber combat with the Reborn is still not very fluid, and it's a little awkward. Mind you, it's still good, but comparatively, it could have been better.
 
-`Tuesday, November 21, 2006, 11:20 PM CST`
+`Tuesday, November 21, 2006, 11:20 PM`
 
 Finished the 12th level. The final fight with Tavion wasn't as hard as I thought it would be. I just lured her into one of the dark corridors and used Force Speed and quick taps of primary fire to defeat her.
 
 I was hoping the Force power rankings would increase, but they didn't. Perhaps they will increase in the next few levels or so. It would be fantastic to have the same sort of powers as the Reborn.
 
-#### Tuesday, November 28, 2006, 11:47 PM CST
+#### Tuesday, November 28, 2006, 11:47 PM
 
 Three more levels to go, and I will finish my first Star Wars game. It should have been Phantom Menace, but unfortunately that CD got damaged and I couldn't play any longer, just when there were 6 levels remaining. That game was a lot more difficult than this game, I felt, because the view is more isometric and not strictly third person. But some of the levels were fantastic, and the puzzles were hard to figure out as well.
 
 However, I like this game better than Phantom Menace, and I cannot wait to get to the end.
 
-#### Thursday, November 30, 2006, 10:13 AM CST
+#### Thursday, November 30, 2006, 10:13 AM
 
 Just finished the game. The final level wasn't as difficult as I thought it would be. I have been playing a whole lot over the last couple of days, and I went through the levels pretty quickly. Just when I felt I'd had enough of the Force and lightsabers for a while, I finished the game.
 
