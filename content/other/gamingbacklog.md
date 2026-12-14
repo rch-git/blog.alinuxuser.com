@@ -8,7 +8,7 @@ title: 'Gaming Backlog'
 3. ARMA 3; 31h 47m
 4. Assassin's Creed Chronicles: China; 7h 53m
 5. Assassin's Creed Chronicles: Russia; 7h 35m
-6. <span class='green-highlight'>Bastion; 8h 15m</span>
+6. <span class='white-highlight'>Bastion; 8h 15m</span>
 7. Batman: Arkham Knight; 30h 57m
 8. <span class='white-highlight'>Batman: Arkham Origins; 18h 34m</span>
 9. BioShock 2; 12h 56m

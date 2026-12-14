@@ -429,5 +429,7 @@ cover:
   * Thursday, November 26, 2026, 12:37:00 PM
 * Cyberpunk 2077: Phantom Liberty
   * Tuesday, December 1, 2026, 10:15:00 PM
+* Bastion
+  * Sunday, December 13, 2026, 5:38:00 PM
 
-__TOTAL: 186__
+  __TOTAL: 187__

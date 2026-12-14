@@ -51,3 +51,9 @@ Played a lot. I think I am nearing the end of the game, but the pure padding at 
 `Sunday, December 13, 2026, 4:47 PM CST`
 
 Took a break. Got a slice of Sam's pizza. Going to play more. 
+
+`Sunday, December 13, 2026, 5:40 PM CST`
+
+Finished the game. Its a solid game. The end game wasn't as great and I felt like it overstayed its welcome. 
+
+I think its worth playing. Its worth $5. I finished it in 6.9 hours. Now on to the next game...perhaps Borderlands 3.
