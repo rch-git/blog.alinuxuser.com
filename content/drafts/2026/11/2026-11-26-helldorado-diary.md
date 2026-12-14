@@ -2,7 +2,7 @@
 title: 'Helldorado Diary'
 date: 2026-11-26T15:42:24
 draft: true
-tags: ["game review"]
+tags: ["game diary"]
 ---
 
 #### Thursday, November 26, 2026, 3:42 PM CST
