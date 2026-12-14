@@ -2,7 +2,7 @@
 title: 'Terminator 3: War of the Machines (PC) Review'
 date: 2008-01-06T00:00:00
 draft: false
-tags: ["game review", "terminator"]
+tags: ["game review"]
 ---
 _I finished this game on `Saturday, July 22, 2006, 5:41:00 PM`. This review was first published on GameSpot on January 06, 2008._
 
