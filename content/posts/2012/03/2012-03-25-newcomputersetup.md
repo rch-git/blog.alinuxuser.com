@@ -2,7 +2,7 @@
 title: 'New Computer Setup'
 date: 2012-03-25T19:07:00
 draft: false
-tags: ["computer setup"]
+tags: ["hardware"]
 ---
 I have recently added some LED bias lights to my monitor. The previous bias lights I had were {{< newtab href="https://www.amazon.com/gp/product/B0053B347M" text="USB based" >}}; they wouldn’t change color, and they did not have an ON/OFF switch. So I bought a different set of lights from {{< newtab href="https://www.amazon.com/gp/product/B0040FJ27S" text="Amazon" >}}.
 
