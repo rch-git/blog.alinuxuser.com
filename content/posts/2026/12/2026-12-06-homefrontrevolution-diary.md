@@ -71,4 +71,4 @@ I did not get to play any games all week. I am going to back up the saves and re
 | Optical Drive | ASUS DRW-24F1ST c |
 | Keyboard | Hexgears X5 Dark Knight Wireless Kaihl Box Red Switch |
 | Mouse | HyperX Pulsefire FPS Pro |
-| Headset | Razer BlackShark V2 |
+| Headset | Creative Sound Blaster Blaze |
