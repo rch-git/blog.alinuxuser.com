@@ -6,7 +6,7 @@ cover:
   image: "https://pub-547199c383d84d3aaec67970e5758c08.r2.dev/rysesonofrome-review/01-rysesonofrome-review.jpg"
   caption: 'Made with Grok'
   relative: false # ← explicit for static folder images
-tags: ["game review", "ryse"]
+tags: ["game review"]
 ---
 
 Ryse: Son of Rome made me realize that life is too short to play mediocre games. No more. Great games only from here on.

@@ -6,7 +6,7 @@ cover:
   image: "https://cdn.jsdelivr.net/gh/rch-git/staticcontent@master/images/xmenoriginswolverine-review/01-xmenoriginswolverine-review.jpg"
   caption: 'Made with Grok'
   relative: false # ← explicit for static folder images
-tags: ["game review", "xmen"]
+tags: ["game review"]
 ---
 _I finished this game on `Saturday, August 3, 2024, 5:37 PM`._
 
