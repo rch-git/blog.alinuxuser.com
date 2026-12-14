@@ -2,7 +2,7 @@
 date: 2023-06-30T10:11:00
 draft: false
 title: 'Alan Wake (PC) Review'
-tags: ["alan wake", "game review"]
+tags: ["game review"]
 ---
 
 I played the regular PC version of the game released on Feb 16, 2012 (according to Steam). I understand that this game is beloved by many, and I am not trying to be a contrarian. I enjoyed Alan Wake, but in my opinion, the only thing great about this game is the atmosphere. For a game that is released over a decade ago, the visuals hold up very well. I played this game on an ultrawide display (3440x1440) and I had absolutely no issues whatsoever. Fantastic.
