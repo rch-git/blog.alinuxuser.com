@@ -2,7 +2,7 @@
 date: 2023-07-03T08:44:00
 draft: false
 title: 'SUPERHOT (PC) Review'
-tags: ["superhot", "game review"]
+tags: ["game review"]
 ---
 I heard about this game when it was released back in 2016. It looked interesting but I didn't want to buy it because I wasn't entirely sure if I would like it.
 

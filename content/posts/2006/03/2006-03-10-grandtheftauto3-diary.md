@@ -7,7 +7,7 @@ tags: ["grand theft auto", "game diary"]
 
 I intend to write about the games that I am currently playing. I want to record my progress and my thoughts throughout the games that I play.
 
-#### Friday, March 10, 2006, 10:48 PM CST
+#### Friday, March 10, 2006, 10:48 PM
 
 Currently playing GTA 3. I finished the "Espresso-2-Go!" mission today. Two more missions to go until the end of the game. I think I have played this game for about two months. I am not too sure, but it's certainly addictive.
 
@@ -17,27 +17,27 @@ Sure enough, it has a lot of violence, and it's certainly not for everyone, beca
 
 All in all, I think the makers got everything just right. And as the popular saying goes, you are only as violent as you want to be.
 
-#### Saturday, March 11, 2006, 9:04 AM CST
+#### Saturday, March 11, 2006, 9:04 AM
 
 I intend to find more hidden packages before I go on to finish the game. I think I have found about 62 of them. I want to make it to 100. Very ambitious, but with a good walkthrough in hand, I don't think it's going to be very difficult. :D
 
-`Saturday, March 11, 2006, 9:27 AM CST`
+`Saturday, March 11, 2006, 9:27 AM`
 
 Found one more hidden package in Portland, increasing the count to 63. I am too lazy to find the rest now, so I think I shall get some sleep. I will probably get back to this game at night. For now, I want to sleep for an hour and then start studying.
 
-`Saturday, March 11, 2006, 2:28 PM CST`
+`Saturday, March 11, 2006, 2:28 PM`
 
 Found one more hidden package. I'll play this game again at night. For now, I really should get back to studying. I wouldn't want to fail the exams I have next week. As the saying goes, study hard, play harder!
 
-`Saturday, March 11, 2006, 10:20 PM CST`
+`Saturday, March 11, 2006, 10:20 PM`
 
 Three more hidden packages in Staunton Island! Got to study now!
 
-#### Sunday, March 12, 2006, 1:01 PM CST
+#### Sunday, March 12, 2006, 1:01 PM
 
 Finally made it to 70 hidden packages, and I also earned quite a tidy sum through Taxi missions. I want to find 10 more hidden packages so I can get the Sniper. It looks like I am going to need it in the last level of the game.
 
-#### Tuesday, March 21, 2006, 10:01 PM CST
+#### Tuesday, March 21, 2006, 10:01 PM
 
 Did some random driving in the city. I made some money by blowing up some cars, doing stunts, and accidentally driving over people.
 
@@ -45,7 +45,7 @@ I attempted the mission called S.A.M., the penultimate mission of the game, and 
 
 I am not looking forward to playing the last mission of the game. That mission seems very difficult. I have just read the walkthrough. Apparently, I am going to lose all the weapons I have. Ah well...
 
-#### Wednesday, March 22, 2006, 6:40 AM CST
+#### Wednesday, March 22, 2006, 6:40 AM
 
 Played and finished the S.A.M. mission, but at the expense of my bulletproof Patriot.
 
@@ -53,7 +53,7 @@ The stupidest thing happened. I finished the entire mission and was making my wa
 
 Perhaps I'll replay the mission.
 
-#### Tuesday, March 28, 2006, 2:58 AM CST
+#### Tuesday, March 28, 2006, 2:58 AM
 
 Finished the game a couple of days ago. I couldn't update this post earlier because of my internet.
 

@@ -2,7 +2,7 @@
 title: 'Ryse Son of Rome Diary'
 date: 2026-08-26T16:46:17
 draft: false
-tags: ["game diary"]
+tags: ["game diary", "ryse"]
 ---
 #### Wednesday, August 26, 2026, 4:47 PM CDT
 
