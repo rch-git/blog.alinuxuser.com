@@ -68,3 +68,11 @@ Onwards with the game.
 `Wednesday, December 16, 2026, 9:14 PM CST`
 
 I am tired. Played a little bit. Done for the day. I am going to go to bed. 
+
+#### Thursday, December 17, 2026, 6:57 PM CST
+
+Started playing just a few minutes ago. I am trying to level up before I start playing the main story missions. 
+
+`Thursday, December 17, 2026, 7:33 PM CST`
+
+Done for now. I am feeling sleepy. Its cold out and I feel like going into bed. 
