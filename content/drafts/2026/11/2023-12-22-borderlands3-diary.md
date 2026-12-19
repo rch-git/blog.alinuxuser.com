@@ -90,3 +90,7 @@ Walked ~2 miles to Freddy's. It was Ok. Expensive though, but that is to be expe
 I am going to spend the rest of the evening playing. Want to make progress in the game. The livestreamer boss fight was quite good. Level design and art was great.
 
 Going to see what else is in store. 
+
+`Saturday, December 19, 2026, 5:12 PM CST`
+
+Got to Sanctuary. I am liking the game. It looks beautiful. I got a pistol that is excellent. 
