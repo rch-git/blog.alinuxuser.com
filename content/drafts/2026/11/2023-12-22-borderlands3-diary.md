@@ -83,3 +83,10 @@ Started playing a little bit ago and power went because the circuit tripped. Goi
 
 Maybe I should pay attention? I will try. 
 
+#### Saturday, December 19, 2026, 4:20 PM CST
+
+Walked ~2 miles to Freddy's. It was Ok. Expensive though, but that is to be expected in 2026. I could have bought Red Dead Redemption instead, but I spent it on a burger, fries and a drink. 
+
+I am going to spend the rest of the evening playing. Want to make progress in the game. The livestreamer boss fight was quite good. Level design and art was great.
+
+Going to see what else is in store. 
