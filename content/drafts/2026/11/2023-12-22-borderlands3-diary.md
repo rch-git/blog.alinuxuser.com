@@ -76,3 +76,10 @@ Started playing just a few minutes ago. I am trying to level up before I start p
 `Thursday, December 17, 2026, 7:33 PM CST`
 
 Done for now. I am feeling sleepy. Its cold out and I feel like going into bed. 
+
+#### Friday, December 18, 2026, 8:20 PM CST
+
+Started playing a little bit ago and power went because the circuit tripped. Going to start playing more. I am playing this game without paying any attention to the story. I have a video playing on YouTube while I am playing. I am not paying attention to anything other than collecting guns and killing enemies. I have absolutely no idea what is going on. 
+
+Maybe I should pay attention? I will try. 
+

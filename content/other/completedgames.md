@@ -143,7 +143,7 @@ cover:
 
 <table>
 <tr>
-<td>GTA 3</td>
+<td>Grand Theft Auto 3</td>
 <td>Friday, March 24, 2006, 11:30 AM</td>
 </tr>
 <tr>
