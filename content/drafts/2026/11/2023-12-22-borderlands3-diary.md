@@ -56,3 +56,41 @@ Tornado watch appears to be over, and I do not hear any thunder outside, so I wa
 `Saturday, December 5, 2026, 9:56 PM CST`
 
 Done for the night. Did quite a few side missions. Will play main missions tomorrow. I never played Homefront today. Might do so tomorrow. 
+
+#### Wednesday, December 16, 2026, 8:42 PM CST
+
+Going to play for a little bit. Rare weekday gaming. 
+
+Epic launcher received an update. Its worse than before. They some how cannot vibe code a simple UI like Steam. I am embarrassed for them. 
+
+Onwards with the game. 
+
+`Wednesday, December 16, 2026, 9:14 PM CST`
+
+I am tired. Played a little bit. Done for the day. I am going to go to bed. 
+
+#### Thursday, December 17, 2026, 6:57 PM CST
+
+Started playing just a few minutes ago. I am trying to level up before I start playing the main story missions. 
+
+`Thursday, December 17, 2026, 7:33 PM CST`
+
+Done for now. I am feeling sleepy. Its cold out and I feel like going into bed. 
+
+#### Friday, December 18, 2026, 8:20 PM CST
+
+Started playing a little bit ago and power went because the circuit tripped. Going to start playing more. I am playing this game without paying any attention to the story. I have a video playing on YouTube while I am playing. I am not paying attention to anything other than collecting guns and killing enemies. I have absolutely no idea what is going on. 
+
+Maybe I should pay attention? I will try. 
+
+#### Saturday, December 19, 2026, 4:20 PM CST
+
+Walked ~2 miles to Freddy's. It was Ok. Expensive though, but that is to be expected in 2026. I could have bought Red Dead Redemption instead, but I spent it on a burger, fries and a drink. 
+
+I am going to spend the rest of the evening playing. Want to make progress in the game. The livestreamer boss fight was quite good. Level design and art was great.
+
+Going to see what else is in store. 
+
+`Saturday, December 19, 2026, 5:12 PM CST`
+
+Got to Sanctuary. I am liking the game. It looks beautiful. I got a pistol that is excellent. 

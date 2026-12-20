@@ -2,7 +2,7 @@
 title: 'Commanche 4 Review'
 date: 2007-06-10T00:00:00
 draft: false
-tags: ["game review", "commanche"]
+tags: ["game review"]
 cover:
   image: "https://pub-547199c383d84d3aaec67970e5758c08.r2.dev/comance4-review/01-comance4-review.jpeg"
   relative: false # ← explicit for static folder images
