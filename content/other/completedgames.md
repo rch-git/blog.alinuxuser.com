@@ -9,6 +9,15 @@ cover:
   relative: false # ← explicit for static folder images
 ---
 
+<style>
+:root .post-content.md-content table:not(.highlighttable, .highlight table, .gist .highlight) :is(th, td) {
+  border-color: #b0b0b0;
+}
+:root[data-theme="dark"] .post-content.md-content table:not(.highlighttable, .highlight table, .gist .highlight) :is(th, td) {
+  border-color: #727880;
+}
+</style>
+
 ### 2000
 
 <table>

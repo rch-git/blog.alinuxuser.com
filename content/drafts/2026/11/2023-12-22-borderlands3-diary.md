@@ -94,3 +94,15 @@ Going to see what else is in store.
 `Saturday, December 19, 2026, 5:12 PM CST`
 
 Got to Sanctuary. I am liking the game. It looks beautiful. I got a pistol that is excellent. 
+
+`Saturday, December 19, 2026, 8:15 PM CST`
+
+Done for the day. 
+
+#### Sunday, December 20, 2026, 6:37 PM CST
+
+Miserable day. Car troubles. I am mentally exhausted. I want to play for a bit of and zone out.
+
+`Sunday, December 20, 2026, 7:41 PM CST`
+
+Not feeling too good. Going to call it a night. 
