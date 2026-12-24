@@ -106,3 +106,19 @@ Miserable day. Car troubles. I am mentally exhausted. I want to play for a bit o
 `Sunday, December 20, 2026, 7:41 PM CST`
 
 Not feeling too good. Going to call it a night. 
+
+#### Wednesday, December 23, 2026, 9:45 PM CST
+
+Did some Christmas food shopping. I am not working again till December 28, 2026. Its cold outside. Got some hot chocolate. Time to play some Borderlands 3.
+
+`Wednesday, December 23, 2026, 11:01 PM CST`
+
+I feel like Borderlands 3 is plainly better than Borderlands 2 in every way. I can't really comment on the narrative because I am not really paying any attention to it. I tend to zone out. The dialogue is not horrible. 
+
+The most important thing I noticed is that it works well at high refresh rate. The last few games had issues with high refresh rates. 
+
+Visuals are excellent. Gameplay is more refined. The annoying parts of the previous games are toned down to some extent. 
+
+The issue I am having now is not finding an ammo station so I can clear the inventory. I had a similar problem in the last game as well. They are not consistent about the placement of ammo stations. 
+
+I am glad I started playing this game. I think its a bit of an unpopular opinion that I think this is the best Borderlands game I played to date. I do not own Borderlands 4, and I hope it is better than this one!

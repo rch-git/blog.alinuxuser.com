@@ -1,5 +1,5 @@
 baseURL: https://blog.alinuxuser.com/
-languageCode: en-us
+locale: en-US
 title: blog | alinuxuser
 theme: ["PaperMod"]
 
