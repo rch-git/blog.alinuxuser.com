@@ -1,9 +1,37 @@
 ---
 title: 'Cyberpunk 2077 Diary'
-date: 2026-10-03T20:10:33
+date: 2022-06-01T18:17:00
 draft: false
-tags: ["game diary"]
+tags: ["game diary", "cyberpunk"]
 ---
+
+#### Wednesday, June 1, 2022, 6:17 PM CDT
+
+I am writing this post to commemorate last night's gaming session. I was playing Cyberpunk 2077, and it's probably the most fun I've had with an RPG in a very long time.
+
+Years from now, I want to look back on this gaming session and remember the fun time. There are many such gaming memories over the years, some over 20 years old. That one time when I started playing the Tomb Raider 3 demo when I first got my computer back in 2000, when I played the tutorial level of Tomb Raider 4 late at night, that one session of Quake 3 with my neighbor where I won the round with about 5 seconds to spare (we talk about it to this day, after 15 years), when I beat Commandos after playing all night, that super frustrating session of GTA 3 where I resorted to using cheats to finish the level, the ending of Half-Life 2 Episode 2, when I first stepped out of the vault in Fallout 3, and when I played the beta of Battlefield 4 early in the morning and knew that it was going to be a special game. I could go on.
+
+So what was so great about last evening's gaming session that inspired me to write this?
+
+It's hard to articulate, but I will try.
+
+I am generally not a fan of replaying sections of a single-player game over and over again. I find it a complete waste of time. I've got a big backlog of games to get through, so I don't want to "waste" time replaying a section of the game. Last night was different. I was playing Cyberpunk 2077. The game is in a fairly decent state now, by the way. I was on my way to start a side mission, navigating through the traffic at high speed on a random bike I found, when a notification on the mini map popped up that there was an assault in progress. I decided to engage.
+
+What ensued was the most fun I've had in an RPG in a very long time. It reminded me of the time I spent playing Witcher 3.
+
+This seemingly random encounter with a bunch of enemies turned into quite a battle. I don't have the best gear, and I am quite underpowered to take on the enemies. I went into the battle head-on, and I was defeated almost immediately. I was not prepared for that. This started a 1 hour battle where I kept retrying different strategies, and eventually took out all the enemies.
+
+I discovered that enemies have weaknesses, and learned to exploit them. It took about 7 or 8 tries to win this skirmish. I could have easily left and leveled up, and returned when I had better weapons etc., but it was just too much fun to try and "beat" the game. For about 1 hour, I forgot about life, and I was immersed in the game. I could have gone on for another hour.
+
+I know this will be one of those moments that I am going to look back on fondly years from now.
+
+<p>
+{{< youtube egQkR6A1xbo >}}
+</p>
+
+I am going to spend the rest of the evening playing more Cyberpunk 2077.
+
+_This post is published on Apr 09, 2026 Thursday 07:19:12 PM CDT_
 
 #### Saturday, October 3, 2026, 8:11 PM CDT
 

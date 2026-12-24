@@ -1,7 +1,7 @@
 ---
 title: 'Path of Exile 2 Diary'
 date: 2026-12-15T19:40:38
-draft: false
+draft: true
 tags: ["game diary"]
 ---
 
