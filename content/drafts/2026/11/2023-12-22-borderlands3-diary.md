@@ -122,3 +122,13 @@ Visuals are excellent. Gameplay is more refined. The annoying parts of the previ
 The issue I am having now is not finding an ammo station so I can clear the inventory. I had a similar problem in the last game as well. They are not consistent about the placement of ammo stations. 
 
 I am glad I started playing this game. I think its a bit of an unpopular opinion that I think this is the best Borderlands game I played to date. I do not own Borderlands 4, and I hope it is better than this one!
+
+#### Thursday, December 24, 2026, 2:59 PM CST
+
+Christmas eve. Going to play and stream for 2 hours and then start preparing dinner. Going to send a message to my friend and ask him to join. Will be streaming on Twitch this time. The YouTube experiment didn't work out. 
+
+`Thursday, December 24, 2026, 3:48 PM CST`
+
+Power went. Crazy. We suspect it is the space heater. Its a new space heater we bought on Amazon. Swapped it with another space old space heater. 
+
+Friend was going to sleep, so I am going to play some more without streaming. 
