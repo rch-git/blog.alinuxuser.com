@@ -167,3 +167,6 @@ Going to resume playing. Worked on goals for 2027 this morning with Muse. Came u
 
 As for Borderlands 3, I feel like I am about a couple of levels short of where I need to be. I am level 16 right now, and the enemies I am encountering are level 18. Will do some side quests.
 
+`Friday, December 25, 2026, 4:46 PM CST`
+
+Completed a main mission where I fought a level 20 boss, and then did a side quest. Leveled up to 18 now. I am going to take a break. Will be talking to family in a little bit. 
