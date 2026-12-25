@@ -132,3 +132,23 @@ Christmas eve. Going to play and stream for 2 hours and then start preparing din
 Power went. Crazy. We suspect it is the space heater. Its a new space heater we bought on Amazon. Swapped it with another space old space heater. 
 
 Friend was going to sleep, so I am going to play some more without streaming. 
+
+`Thursday, December 24, 2026, 4:38 PM CST`
+
+Finished the boss fight. Unlocked the class mod perk at level 13. 
+
+I am convinced that the people that work at Gearbox have absolutely no idea how to design an inventory system. It is by far the worst I have seen in game. Even more so than Red Dead Redemption 2, which is saying something. 
+
+`Thursday, December 24, 2026, 8:16 PM CST`
+
+Finished Christmas dinner. It was very good. I got some pumpkin spice cake and a cheesecake, and some Sam's Zero. I also have the space heater going (because its very cold outside), and I am hoping this older space heater won't cause the circuit to trip! 
+
+Onwards with Borderlands 3. 
+
+`Thursday, December 24, 2026, 10:36 PM CST`
+
+I am thoroughly impressed by the visual design of this game. Its the complete opposite of their UX. I am in the level that sends to a planet with low gravity. Its very well done. 
+
+Most of the weapons in the game are trash tier.
+
+I think I will stop for now, and resume tomorrow. 
