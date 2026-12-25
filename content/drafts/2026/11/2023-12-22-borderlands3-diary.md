@@ -160,3 +160,10 @@ I will play a little bit more, and then go to bed.
 #### Friday, December 25, 2026, 1:30 AM CST
 
 Clearly I played for way too long. I am hungry now. I will eat something and go to bed. 
+
+`Friday, December 25, 2026, 3:08 PM CST`
+
+Going to resume playing. Worked on goals for 2027 this morning with Muse. Came up with some pretty good goals including games I need to finish. 
+
+As for Borderlands 3, I feel like I am about a couple of levels short of where I need to be. I am level 16 right now, and the enemies I am encountering are level 18. Will do some side quests.
+
