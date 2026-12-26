@@ -184,3 +184,11 @@ Going to play some now while VMWare Workstation cleans up a snapshot.
 `Saturday, December 26, 2026, 3:35 PM CST`
 
 Died. Going to finish the VM cleanup. 
+
+`Saturday, December 26, 2026, 4:58 PM CST`
+
+I am done with the VM cleanup. I am going to play for a bit, and then make dinner. 
+
+`Saturday, December 26, 2026, 5:39 PM CST`
+
+Looted the vault. That level was awesome. I am constantly impressed by the visuals in this game. Also the annoying character lives...why does it have to be this way? Closing it for today. May play later in the evening. Not sure. Probably not. 
