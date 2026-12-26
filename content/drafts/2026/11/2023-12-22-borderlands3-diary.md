@@ -174,3 +174,9 @@ Completed a main mission where I fought a level 20 boss, and then did a side que
 `Friday, December 25, 2026, 6:25 PM CST`
 
 Played some more. I am going to take a break for a bit. There is a lot more to go. 
+
+#### Saturday, December 26, 2026, 3:12 PM CST
+
+Spent all morning doing some computer organization. Discovered some old drives that I formatted. These days, storage is very important. 
+
+Going to play some now while VMWare Workstation cleans up a snapshot. 
