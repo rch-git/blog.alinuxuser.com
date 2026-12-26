@@ -170,3 +170,7 @@ As for Borderlands 3, I feel like I am about a couple of levels short of where I
 `Friday, December 25, 2026, 4:46 PM CST`
 
 Completed a main mission where I fought a level 20 boss, and then did a side quest. Leveled up to 18 now. I am going to take a break. Will be talking to family in a little bit. 
+
+`Friday, December 25, 2026, 6:25 PM CST`
+
+Played some more. I am going to take a break for a bit. There is a lot more to go. 
