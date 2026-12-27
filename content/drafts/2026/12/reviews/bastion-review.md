@@ -17,3 +17,6 @@ Music deserves a very special mention. Its so very good and I want to find the s
 
 Its not a very long game, but there is re-playability for those that are inclined to replay games. That will never be me. With the kind of backlog I have, I will almost never replay games, Cyberpunk 2077 and The Witcher 3 being exceptions. 
 
+The thing that was hard for me to get used to was the perspective. The game perspective is a "crooked". I don't know how else to explain it. To push forward, I would have to would `W` and `A` or `D` because you have to walk diagonally more often than not. This took some getting used to and often led to my character falling off the edge of the world. This is not a big most of the time, because you would instantly respawn and lose a little bit of health. 
+
+I believe I paid less than $5 for this. I purchased it on Humble Bundle over a decade ago. For the price I paid for it, I got my money's worth. I recommend picking this up if you can find it for that price. 
