@@ -970,11 +970,11 @@ cover:
 <td>Sunday, September 6, 2026, 7:02:00 PM</td>
 </tr>
 <tr>
-<td>Borderlands 2</td>
+<td>{{< newtab href="/posts/2026/12/reviews/borderlands2-review/" text="<span class='link-color'>Borderlands 2</span>" >}}</td>
 <td>Friday, October 2, 2026, 10:45:00 PM</td>
 </tr>
 <tr>
-<td>Project Snowblind</td>
+<td>{{< newtab href="/posts/2026/11/reviews/projectsnowblind-review/" text="<span class='link-color'>Project Snowblind</span>" >}}</td>
 <td>Thursday, November 26, 2026, 12:37:00 PM</td>
 </tr>
 <tr>

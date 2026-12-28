@@ -132,3 +132,63 @@ Christmas eve. Going to play and stream for 2 hours and then start preparing din
 Power went. Crazy. We suspect it is the space heater. Its a new space heater we bought on Amazon. Swapped it with another space old space heater. 
 
 Friend was going to sleep, so I am going to play some more without streaming. 
+
+`Thursday, December 24, 2026, 4:38 PM CST`
+
+Finished the boss fight. Unlocked the class mod perk at level 13. 
+
+I am convinced that the people that work at Gearbox have absolutely no idea how to design an inventory system. It is by far the worst I have seen in game. Even more so than Red Dead Redemption 2, which is saying something. 
+
+`Thursday, December 24, 2026, 8:16 PM CST`
+
+Finished Christmas dinner. It was very good. I got some pumpkin spice cake and a cheesecake, and some Sam's Zero. I also have the space heater going (because its very cold outside), and I am hoping this older space heater won't cause the circuit to trip! 
+
+Onwards with Borderlands 3. 
+
+`Thursday, December 24, 2026, 10:36 PM CST`
+
+I am thoroughly impressed by the visual design of this game. Its the complete opposite of their UX. I am in the level that sends to a planet with low gravity. Its very well done. 
+
+Most of the weapons in the game are trash tier.
+
+I think I will stop for now, and resume tomorrow. 
+
+`Thursday, December 24, 2026, 11:43 PM CST`
+
+I will play a little bit more, and then go to bed. 
+
+#### Friday, December 25, 2026, 1:30 AM CST
+
+Clearly I played for way too long. I am hungry now. I will eat something and go to bed. 
+
+`Friday, December 25, 2026, 3:08 PM CST`
+
+Going to resume playing. Worked on goals for 2027 this morning with Muse. Came up with some pretty good goals including games I need to finish. 
+
+As for Borderlands 3, I feel like I am about a couple of levels short of where I need to be. I am level 16 right now, and the enemies I am encountering are level 18. Will do some side quests.
+
+`Friday, December 25, 2026, 4:46 PM CST`
+
+Completed a main mission where I fought a level 20 boss, and then did a side quest. Leveled up to 18 now. I am going to take a break. Will be talking to family in a little bit. 
+
+`Friday, December 25, 2026, 6:25 PM CST`
+
+Played some more. I am going to take a break for a bit. There is a lot more to go. 
+
+#### Saturday, December 26, 2026, 3:12 PM CST
+
+Spent all morning doing some computer organization. Discovered some old drives that I formatted. These days, storage is very important. 
+
+Going to play some now while VMWare Workstation cleans up a snapshot. 
+
+`Saturday, December 26, 2026, 3:35 PM CST`
+
+Died. Going to finish the VM cleanup. 
+
+`Saturday, December 26, 2026, 4:58 PM CST`
+
+I am done with the VM cleanup. I am going to play for a bit, and then make dinner. 
+
+`Saturday, December 26, 2026, 5:39 PM CST`
+
+Looted the vault. That level was awesome. I am constantly impressed by the visuals in this game. Also the annoying character lives...why does it have to be this way? Closing it for today. May play later in the evening. Not sure. Probably not. 
