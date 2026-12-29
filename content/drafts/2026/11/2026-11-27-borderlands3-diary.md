@@ -200,3 +200,11 @@ Did not play games for a few days now. Was busy with other things. Got my goals 
 `Tuesday, December 29, 2026, 12:06 PM CST`
 
 Taking a break. Going to edit some videos and maybe get a snack. 
+
+`Tuesday, December 29, 2026, 1:40 PM CST`
+
+I am having Grok Bot convert all the old html files into PDFs that will be readable on mobile, because why not? While its busy doing that, I will play some Borderlands. 
+
+`Tuesday, December 29, 2026, 4:55 PM CST`
+
+Done for the day I think. I am going to make some food now. I haven't eaten anything. Finished the Warden boss. Pretty good. The game is most fun when it doesn't get in the way without all the narrative. 
