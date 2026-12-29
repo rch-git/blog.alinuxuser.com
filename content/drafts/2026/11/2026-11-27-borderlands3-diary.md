@@ -192,3 +192,11 @@ I am done with the VM cleanup. I am going to play for a bit, and then make dinne
 `Saturday, December 26, 2026, 5:39 PM CST`
 
 Looted the vault. That level was awesome. I am constantly impressed by the visuals in this game. Also the annoying character lives...why does it have to be this way? Closing it for today. May play later in the evening. Not sure. Probably not. 
+
+#### Tuesday, December 29, 2026, 10:40 AM CST
+
+Did not play games for a few days now. Was busy with other things. Got my goals set for 2027 (mostly). I am off for the next few days, so I intend to make the most out of it. Will start playing now. 
+
+`Tuesday, December 29, 2026, 12:06 PM CST`
+
+Taking a break. Going to edit some videos and maybe get a snack. 
