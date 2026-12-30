@@ -220,3 +220,7 @@ The mission to find the third vault key is dragging on quite a bit. The manor le
 `Tuesday, December 29, 2026, 10:34 PM CST`
 
 I just looked the walk through on IGN, and there are 10 more missions to go. I don't think I will be able to finish this before new year 2027.
+
+#### Wednesday, December 30, 2026, 1:46 PM CST
+
+Editing videos. I will play in a bit. 
