@@ -230,3 +230,7 @@ Editing videos. I will play in a bit.
 Editing videos is done. I tried to use Ubuntu VM over RDP to update the blog while I am playing, but the performance is just not very good. I feel like the display manager is not great for RDP. I can make it work, but the experience with Mint is comparatively smoother, even though I am not a big fan of the UI. 
 
 Anyway, we have a game to finish. 
+
+`Wednesday, December 30, 2026, 4:25 PM CST`
+
+25 hours into the game, and 10 more levels to go. Just finished The Guns of Reliance. Continuing with The Family Jewel. 
