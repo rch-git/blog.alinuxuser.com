@@ -234,3 +234,7 @@ Anyway, we have a game to finish.
 `Wednesday, December 30, 2026, 4:25 PM CST`
 
 25 hours into the game, and 10 more levels to go. Just finished The Guns of Reliance. Continuing with The Family Jewel. 
+
+`Wednesday, December 30, 2026, 4:59 PM CST`
+
+I do not like this level I am in. Kind of boring. Also encoutnered a bug which caused an enemy to clip out of the level, and I am not able to complete the checkpoint. Have to restart. Want to take a break. 
