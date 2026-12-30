@@ -224,3 +224,9 @@ I just looked the walk through on IGN, and there are 10 more missions to go. I d
 #### Wednesday, December 30, 2026, 1:46 PM CST
 
 Editing videos. I will play in a bit. 
+
+`Wednesday, December 30, 2026, 2:22 PM CST`
+
+Editing videos is done. I tried to use Ubuntu VM over RDP to update the blog while I am playing, but the performance is just not very good. I feel like the display manager is not great for RDP. I can make it work, but the experience with Mint is comparatively smoother, even though I am not a big fan of the UI. 
+
+Anyway, we have a game to finish. 
