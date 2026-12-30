@@ -216,3 +216,7 @@ Salad and Japanese curry are done. Good thing about eating a salad is the lack o
 `Tuesday, December 29, 2026, 10:31 PM CST`
 
 The mission to find the third vault key is dragging on quite a bit. The manor level looks very beautiful, but its starting to get old. I am going to close for tonight. I wonder if I will be able to finish the game before new year so that I can start on the 2027 designated games. 
+
+`Tuesday, December 29, 2026, 10:34 PM CST`
+
+I just looked the walk through on IGN, and there are 10 more missions to go. I don't think I will be able to finish this before new year 2027.
