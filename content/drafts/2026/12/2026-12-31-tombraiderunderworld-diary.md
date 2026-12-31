@@ -20,3 +20,7 @@ Game looks very good. Locked the game to 60fps with Vsync. I am going to continu
 `Thursday, December 31, 2026, 9:29 AM CST`
 
 I want to play a little bit more. This brings back a lot of memories. 
+
+`Thursday, December 31, 2026, 10:15 AM CST`
+
+There is a manual save function, which is excellent. Also had my first crash while saving the game. So I am going to stop here for now. 
