@@ -238,3 +238,12 @@ Anyway, we have a game to finish.
 `Wednesday, December 30, 2026, 4:59 PM CST`
 
 I do not like this level I am in. Kind of boring. Also encoutnered a bug which caused an enemy to clip out of the level, and I am not able to complete the checkpoint. Have to restart. Want to take a break. 
+
+`Wednesday, December 30, 2026, 7:01 PM CST`
+
+Dinner is done. Dishes are done. Decided to get back into the game for a bit. 
+
+`Wednesday, December 30, 2026, 8:20 PM CST`
+
+Phone call have to stop. 
+
