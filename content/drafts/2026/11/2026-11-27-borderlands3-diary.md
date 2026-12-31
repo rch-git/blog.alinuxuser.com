@@ -247,3 +247,10 @@ Dinner is done. Dishes are done. Decided to get back into the game for a bit.
 
 Phone call have to stop. 
 
+`Wednesday, December 30, 2026, 9:37 PM CST`
+
+Long phone call. Getting back into the game again. 
+
+`Wednesday, December 30, 2026, 10:32 PM CST`
+
+Done for the night. Going to try to get some sleep. It has been difficult to sleep lately. 
