@@ -254,3 +254,9 @@ Long phone call. Getting back into the game again.
 `Wednesday, December 30, 2026, 10:32 PM CST`
 
 Done for the night. Going to try to get some sleep. It has been difficult to sleep lately. 
+
+#### Thursday, December 31, 2026, 2:25 PM CST
+
+Going to play some more before I close for new year's festivities. Nothing major, just going to Sam's, get some dessert, go for a walk, come back and cook dinner (pizza, salad), watch Equilibrium, and maybe play some more Borderlands 3, watch fireworks and go to sleep. 
+
+On with the game. 
