@@ -1,0 +1,18 @@
+---
+title: 'Tomb Raider Underworld Diary'
+date: 2026-12-31T06:43:09
+draft: true
+tags: ["game diary"]
+---
+
+#### Thursday, December 31, 2026, 6:43 AM CST
+
+Installing the game right now via GOG. I am not going to play Helldorado - at least not for a while. I am going to make a concerted effort to only play games in my 2027 list. Of course, I still need to finish Borderlands 3. 
+
+I played the demo of this game back when it was released. I didn't think much of it. I want to play/finish this because its a Tomb Raider game. I don't think its great...but maybe I am wrong. 
+
+Downloaded Nvidia profile inspector to enable Ambient Occlusion. I am going to start the game and check it out. I won't play for long. I got to workout. 
+
+`Thursday, December 31, 2026, 7:12 AM CST`
+
+Game looks very good. Locked the game to 60fps with Vsync. I am going to continue playing this game for a while. See where it takes me. Now I am going to workout. 
