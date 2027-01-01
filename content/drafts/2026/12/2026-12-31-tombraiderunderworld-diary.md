@@ -24,3 +24,7 @@ I want to play a little bit more. This brings back a lot of memories.
 `Thursday, December 31, 2026, 10:15 AM CST`
 
 There is a manual save function, which is excellent. Also had my first crash while saving the game. So I am going to stop here for now. 
+
+#### Friday, January 1, 2027, 1:59 PM CST
+
+Finished financial plan for 2027. I want to focus less on that and more on life. Lets see if I succeed. I am going to play some more now. 
