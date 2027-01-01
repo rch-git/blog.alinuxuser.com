@@ -36,3 +36,7 @@ Ok, taking a break.
 `Friday, January 1, 2027, 4:03 PM CST`
 
 Going to play again. So far its entertaining. I am liking the levels. Its a good start to the new year. I want to try and finish this game by next week. If I get stuck into it over the weekend, that would be possible. 
+
+`Friday, January 1, 2027, 4:36 PM CST`
+
+Finished the first stage. On to coastal Thailand. Its a very beautiful level. I think they did a fantastic job. I can't imagine why this game underperformed. 
