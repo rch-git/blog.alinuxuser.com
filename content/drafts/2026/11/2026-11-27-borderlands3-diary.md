@@ -266,3 +266,11 @@ On with the game.
 Epic tells me that I am 28h56m into the game, and I am about 70% done with Cold as the Grave. There are 7 more missions to go. I still have some way to go. I don't feel like retiring this game. I want to play it through to completion, but I have to say the game does a lot of back tracking and meandering. I don't know how I feel about that. 
 
 I am going to edit some videos now, and I will probably call it a day. 
+
+`Thursday, December 31, 2026, 10:35 PM CST`
+
+Had more Ubuntu VM problems. Resolved it for now. Going to play some before I pause for New Year celebrations, which will involve going outside to look at fireworks and then promptly going to sleep. 
+
+`Thursday, December 31, 2026, 11:49 PM CST`
+
+I am going to close now. I will spend some time with wife and then go to sleep. Here is to a productive, happy and healthy 2027. 
