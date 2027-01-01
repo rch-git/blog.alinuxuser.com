@@ -28,3 +28,7 @@ There is a manual save function, which is excellent. Also had my first crash whi
 #### Friday, January 1, 2027, 1:59 PM CST
 
 Finished financial plan for 2027. I want to focus less on that and more on life. Lets see if I succeed. I am going to play some more now. 
+
+`Friday, January 1, 2027, 2:31 PM CST`
+
+Ok, taking a break.
