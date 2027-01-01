@@ -32,3 +32,7 @@ Finished financial plan for 2027. I want to focus less on that and more on life.
 `Friday, January 1, 2027, 2:31 PM CST`
 
 Ok, taking a break.
+
+`Friday, January 1, 2027, 3:35 PM CST`
+
+Going to play again. So far its entertaining. I am liking the levels. Its a good start to the new year. I want to try and finish this game by next week. If I get stuck into it over the weekend, that would be possible. 
