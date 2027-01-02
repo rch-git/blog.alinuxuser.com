@@ -52,3 +52,11 @@ Done for the day. Going to edit videos and then call it.
 #### Saturday, January 2, 2027, 8:38 AM CST
 
 Finished workout, shower etc. Got my coffee, its cold outside, time for some Tomb Raider. 
+
+`Saturday, January 2, 2027, 9:07 AM CST`
+
+Got stuck. Need to look at a walkthrough. No idea what the game is wanting me to do. I am in the Bhogavati level. 
+
+`Saturday, January 2, 2027, 9:43 AM CST`
+
+Got past that part. Going to take a break. 
