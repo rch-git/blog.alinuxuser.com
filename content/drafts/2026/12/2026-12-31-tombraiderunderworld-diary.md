@@ -60,3 +60,15 @@ Got stuck. Need to look at a walkthrough. No idea what the game is wanting me to
 `Saturday, January 2, 2027, 9:43 AM CST`
 
 Got past that part. Going to take a break. 
+
+`Saturday, January 2, 2027, 10:38 AM CST`
+
+Got another cup of coffee, peanut butter and a protein bar. This is my breakfast for the day. Time to get back into the game. 
+
+`Saturday, January 2, 2027, 11:23 AM CST`
+
+So far the game is holding up very well. I am liking it. The Thailand level is beautiful. I do not know if there is a hindu connection in Thailand, but I won't let any potential inaccuracies get in the way of fun. I think they did a great job. 
+
+What struck me the most is how good the UI is. Compare this UI with any game in the survivor trilogy, and the downgrade is plain to see. The game stays out of your way while you enjoy the level. 
+
+Its amazing to me how much game UIs have devolved in the past few years. 
