@@ -7,7 +7,7 @@ tags: ["game diary"]
 
 #### Thursday, December 31, 2026, 6:43 AM CST
 
-Installing the game right now via GOG. I am not going to play Helldorado - at least not for a while. I am going to make a concerted effort to only play games in my 2027 list. Of course, I still need to finish Borderlands 3. 
+Installing the game right now via GOG. Playing this on `IVYBRIDGE`. I am not going to play Helldorado - at least not for a while. I am going to make a concerted effort to only play games in my 2027 list. Of course, I still need to finish Borderlands 3. 
 
 I played the demo of this game back when it was released. I didn't think much of it. I want to play/finish this because its a Tomb Raider game. I don't think its great...but maybe I am wrong. 
 
@@ -47,4 +47,8 @@ I am going to play some more now and then cook in a while. I have not had anythi
 
 `Friday, January 1, 2027, 6:42 PM CST`
 
-Done for the day. Going to edit videos and then call it. 
+Done for the day. Going to edit videos and then call it.
+
+#### Saturday, January 2, 2027, 8:38 AM CST
+
+Finished workout, shower etc. Got my coffee, its cold outside, time for some Tomb Raider. 
