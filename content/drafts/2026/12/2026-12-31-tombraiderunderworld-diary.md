@@ -40,3 +40,7 @@ Going to play again. So far its entertaining. I am liking the levels. Its a good
 `Friday, January 1, 2027, 4:36 PM CST`
 
 Finished the first stage. On to coastal Thailand. Its a very beautiful level. I think they did a fantastic job. I can't imagine why this game underperformed. 
+
+`Friday, January 1, 2027, 6:11 PM CST`
+
+I am going to play some more now and then cook in a while. I have not had anything to eat all day today. This is the last day of goofing around for a while because things are going to get busy from tomorrow on. 
